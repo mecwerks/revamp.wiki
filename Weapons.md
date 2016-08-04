@@ -29,7 +29,7 @@
 - [ ] QBB-LSW [B2]
 - [ ] RPD [B2]
 
-- Marksman & Sniper Rifles
+###Marksman & Sniper Rifles
 - [ ] Balista [B2]
 - [ ] Barrett .50 Cal [B2]
 - [ ] Dragunov [B2]
@@ -45,7 +45,7 @@
 - [ ] VKS [G]
 - [ ] XPR-50 [B2]
 
-- Shotguns
+###Shotguns
 - [ ] Bulldog [G]
 - [ ] FP6 [G]
 - [ ] KSG [B2]
@@ -56,7 +56,7 @@
 - [ ] Tac 12 [G]
 - [ ] SPAS-12 [B2]
 
-- Submachine Guns
+###Submachine Guns
 - [ ] Bizon [G]
 - [ ] CBJ-MS [G]
 - [ ] K7 [G]
@@ -95,7 +95,7 @@
 - [ ] RPG [B2]
 - [ ] SMAW [B2]
 
-- Misc.
+###Misc.
 - [ ] Blundergat [B2]
 - [ ] Ray Gun [B2]
 - [ ] Ray Gun Mk. II [B2]
